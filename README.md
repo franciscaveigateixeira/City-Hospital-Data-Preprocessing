@@ -5,7 +5,7 @@ This project presents a comprehensive and rigorously structured account of the d
 ---
 
 ## Project Overview
-* **Dataset Size**: 10,008 rows and 16 columns[cite: 27].
+* **Dataset Size**: 10,008 rows and 16 columns.
 * **Data Scope**: Includes demographic attributes, financial indicators, behavioral metrics, insurance information, and patient satisfaction.
 * **Core Goal**: Addressing inconsistencies, standardizing structures, and ensuring internal integrity within each patient's history.
 
@@ -39,4 +39,5 @@ The Analytical Base Table (ABT) consolidates all cleaned data at the patient lev
 * **Satisfaction & Activity**: Metrics include mean, median, minimum, and maximum satisfaction scores, as well as the total number of visits and distinct departments visited.
 
 ---
+
 
